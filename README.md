@@ -1,4 +1,4 @@
- # Hero Bikes Sales Data Analysis
+ ### Hero Bikes Sales Data Analysis
 
 End-to-end data analysis project using *Python (Pandas), **MySQL, and **Power BI*.
 
@@ -11,3 +11,7 @@ End-to-end data analysis project using *Python (Pandas), **MySQL, and **Power BI
 * *Python (Pandas):* Data cleaning (Payment_Method null handling) & calculating Total_Sales_Amount.
 * *MySQL:* Storing cleaned dataset and exporting SQL backup.
 * *Power BI:* Interactive dashboard with model-wise sales and payment method breakdown.
+
+
+###power bi Dashboard preview
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f18bdd9c-8b76-49c5-b784-dddaa9b1828b" />
